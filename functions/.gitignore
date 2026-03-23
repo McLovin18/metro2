@@ -1,0 +1,7 @@
+node_modules/
+# Build outputs (por si usas TypeScript en functions)
+lib/
+dist/
+.env*
+firebase-debug.log*
+npm-debug.log*

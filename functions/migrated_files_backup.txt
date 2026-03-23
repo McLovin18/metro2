@@ -1,0 +1,1 @@
+index.js, .eslintrc.js y package.json han sido migrados a la carpeta raíz functions/. Si necesitas algún código de los archivos viejos, revisa la carpeta metro2/app/functions/functions antes de eliminarla.
